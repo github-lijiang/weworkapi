@@ -1398,6 +1398,17 @@ class CorpAPI extends API
         return Utils::arrayGet($this->rspJson, "tag_group");
     }
 
+    /**
+     * 创建企业客户标签
+     * @param array $params ['group_id'=>'已存在分组ID'] 或 ['group_name'=>'新分组名'], 'tag'=>[['name'=>'标签名'],...]
+     * @return mixed tag_group
+     */
+    public function corp_tag_add($params)
+    {
+        self::_HttpCall(self::ADD_CORP_TAG, 'POST', $params);
+        return Utils::arrayGet($this->rspJson, "tag_group");
+    }
+
     public function get_external_contact($external_userid,$cursor = "")
     { 
         self::_HttpCall(self::GET_EXTERNAL_CONTACT, 'GET', [

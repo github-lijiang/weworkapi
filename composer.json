@@ -1,5 +1,6 @@
 {
   "name": "lijiang/weworkapi",
+  "version": "1.0.5",
   "description": "WeWork API SDK, 企业微信接口客户端SDK封装",
   "keywords": ["weWork"],
   "license": "MIT",
